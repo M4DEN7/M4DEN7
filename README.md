@@ -1,6 +1,6 @@
 Доброго времени суток!
 
-Я Максим, 23 года. Ищу работу на позиции Junior Fruntend/Full Stack/Веб разработчик. Обладаю навыками HTML, CSS, JavaScript, Python. Обладаю знаниями английского языка на уровне B1-B2. Занимаюсь созданием сайтов на заказ.
+Меня зовут Максим, 23 года. Ищу работу на позиции Junior Fruntend/Full Stack/Веб разработчик. Обладаю навыками HTML5, CSS3, JavaScript, Python. Обладаю знаниями английского языка на уровне B1-B2. Занимаюсь созданием сайтов на заказ.
 
 Примеры моих работ:<br>
   1. https://m4den7.github.io/site-interior/
@@ -13,7 +13,7 @@
 
 Hello!
 
-My name is Maxim, and I am 23 years old. I am looking for a position as a Junior Frontend/Full Stac/Web Developer. I have skills in HTML, CSS, JavaScript, and Python, and my English proficiency is at a B1–B2 level. I also create websites on a freelance basis.
+My name is Maxim, and I am 23 years old. I am looking for a position as a Junior Frontend/Full Stac/Web Developer. I have skills in HTML5, CSS3, JavaScript, and Python, and my English proficiency is at a B1–B2 level. I also create websites on a freelance basis.
 
 Examples of my work:<br>
   1. https://m4den7.github.io/site-interior/
