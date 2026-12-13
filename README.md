@@ -1,16 +1,23 @@
-## Hi there 👋
+Доброго времени суток!
 
-<!--
-**M4DEN7/M4DEN7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я Максим, 23 года. Ищу работу на позиции Junior Fruntend/Full Stack/Веб разработчик. Обладаю навыками HTML, CSS, JavaScript, Python. Обладаю знаниями английского языка на уровне B1-B2. Занимаюсь созданием сайтов на заказ.
 
-Here are some ideas to get you started:
+Примеры моих работ:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Связаться со мной:
+  Телеграм: https://t.me/smoooookey404
+  Почта: maks.denisevich.21@mail.ru
+
+Всегда рад обратной связи и вашим предложениям!
+
+Hello!
+
+My name is Maxim, and I am 23 years old. I am looking for a position as a Junior Frontend/Full Stac/Web Developer. I have skills in HTML, CSS, JavaScript, and Python, and my English proficiency is at a B1–B2 level. I also create websites on a freelance basis.
+
+Examples of my work:
+
+My contacts:
+  Telegram: https://t.me/smoooookey404
+  Email: maks.denisevich.21@mail.ru
+
+I look forward to your feedback and your offers!
